@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: promptshield-trusttrace
+    env: python
+    buildCommand: python build.py
+    startCommand: python start.py --host 0.0.0.0 --port $PORT --prod
+    envVars:
+      - key: PROMPTSHIELD_PROD
+        value: "1"

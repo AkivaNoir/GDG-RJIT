@@ -1,0 +1,2 @@
+# PromptShield: TrustTrace uses Python 3.10+ standard library modules only.
+# No third-party pip packages are required to run locally or deploy.
